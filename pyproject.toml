@@ -1,0 +1,12 @@
+[project]
+name = "multi-label-sentiment-classifier"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=5.0.0",
+    "pandas>=2.3.3",
+    "python-dotenv>=1.2.2",
+    "scikit-llm>=1.4.3",
+]
